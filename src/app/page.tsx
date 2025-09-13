@@ -43,7 +43,7 @@ const features = [
 export default function Home() {
   return (
     <div className="flex flex-1 flex-col gap-4 p-4 md:gap-8 md:p-8">
-      <div className="space-y-2">
+      <div className="space-y-2 text-center">
         <h1 className="font-headline text-3xl font-bold tracking-tight bg-gradient-to-r from-red-500 via-yellow-500 to-green-500 bg-clip-text text-transparent">
           Smart Tech
         </h1>
