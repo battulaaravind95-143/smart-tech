@@ -44,8 +44,8 @@ export default function Home() {
   return (
     <div className="flex flex-1 flex-col gap-4 p-4 md:gap-8 md:p-8">
       <div className="space-y-2">
-        <h1 className="font-headline text-3xl font-bold tracking-tight">
-          Welcome to Campus Compass
+        <h1 className="font-headline text-3xl font-bold tracking-tight bg-gradient-to-r from-red-500 via-yellow-500 to-green-500 bg-clip-text text-transparent">
+          Smart Tech
         </h1>
         <p className="text-muted-foreground">
           Your all-in-one guide to navigating campus life.
