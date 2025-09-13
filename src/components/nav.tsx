@@ -12,6 +12,10 @@ import {
   Map,
   Newspaper,
   Phone,
+  Wrench,
+  Utensils,
+  Library,
+  FileText,
 } from 'lucide-react';
 import Link from 'next/link';
 
@@ -21,6 +25,10 @@ const links = [
   { href: '/locations', label: 'Locations', icon: Map },
   { href: '/news', label: 'News', icon: Newspaper },
   { href: '/contacts', label: 'Contacts', icon: Phone },
+  { href: '/facilities', label: 'Facilities', icon: Wrench },
+  { href: '/dining', label: 'Dining', icon: Utensils },
+  { href: '/library', label: 'Library', icon: Library },
+  { href: '/admin', label: 'Admin', icon: FileText },
 ];
 
 export function Nav() {

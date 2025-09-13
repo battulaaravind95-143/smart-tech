@@ -10,6 +10,10 @@ import {
   Newspaper,
   Phone,
   ArrowRight,
+  Wrench,
+  Utensils,
+  Library,
+  FileText,
 } from 'lucide-react';
 import Link from 'next/link';
 
@@ -37,6 +41,30 @@ const features = [
     title: 'Important Contacts',
     description: 'Access a directory of essential contacts.',
     href: '/contacts',
+  },
+  {
+    icon: <Wrench className="size-8 text-primary" />,
+    title: 'Facilities',
+    description: 'Report maintenance issues.',
+    href: '/facilities',
+  },
+  {
+    icon: <Utensils className="size-8 text-primary" />,
+    title: 'Dining',
+    description: 'Explore campus dining options.',
+    href: '/dining',
+  },
+  {
+    icon: <Library className="size-8 text-primary" />,
+    title: 'Library Services',
+    description: 'Access library resources.',
+    href: '/library',
+  },
+  {
+    icon: <FileText className="size-8 text-primary" />,
+    title: 'Administrative Procedures',
+    description: 'Find forms and procedures.',
+    href: '/admin',
   },
 ];
 
