@@ -14,6 +14,7 @@ import {
   Utensils,
   Library,
   FileText,
+  CalendarDays,
 } from 'lucide-react';
 import Link from 'next/link';
 
@@ -65,6 +66,12 @@ const features = [
     title: 'Administrative Procedures',
     description: 'Find forms and procedures.',
     href: '/admin',
+  },
+  {
+    icon: <CalendarDays className="size-8 text-primary" />,
+    title: 'Schedules',
+    description: 'View course and academic schedules.',
+    href: '/schedules',
   },
 ];
 

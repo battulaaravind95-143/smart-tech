@@ -16,6 +16,7 @@ import {
   Utensils,
   Library,
   FileText,
+  CalendarDays,
 } from 'lucide-react';
 import Link from 'next/link';
 
@@ -29,6 +30,7 @@ const links = [
   { href: '/dining', label: 'Dining', icon: Utensils },
   { href: '/library', label: 'Library', icon: Library },
   { href: '/admin', label: 'Admin', icon: FileText },
+  { href: '/schedules', label: 'Schedules', icon: CalendarDays },
 ];
 
 export function Nav() {
