@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "event1",
+      "description": "A lively outdoor concert on a university campus quad.",
+      "imageUrl": "https://picsum.photos/seed/e1/600/400",
+      "imageHint": "campus life"
+    },
+    {
+      "id": "event2",
+      "description": "Students in professional attire talking to recruiters at a career fair.",
+      "imageUrl": "https://picsum.photos/seed/e2/600/400",
+      "imageHint": "student event"
+    },
+    {
+      "id": "event3",
+      "description": "A professor giving a lecture in a modern university hall.",
+      "imageUrl": "https://picsum.photos/seed/e3/600/400",
+      "imageHint": "university lecture"
+    },
+    {
+      "id": "event4",
+      "description": "Actors performing on stage in a dark theater.",
+      "imageUrl": "https://picsum.photos/seed/e4/600/400",
+      "imageHint": "theater performance"
+    },
+    {
+      "id": "news1",
+      "description": "A modern glass and steel university building against a clear sky.",
+      "imageUrl": "https://picsum.photos/seed/n1/600/400",
+      "imageHint": "university building"
+    },
+    {
+      "id": "news2",
+      "description": "A group of students celebrating with a trophy.",
+      "imageUrl": "https://picsum.photos/seed/n2/600/400",
+      "imageHint": "student achievement"
+    },
+    {
+      "id": "news3",
+      "description": "An airplane wing seen from a window, flying over clouds.",
+      "imageUrl": "https://picsum.photos/seed/n3/600/400",
+      "imageHint": "travel abroad"
+    },
+    {
+      "id": "news4",
+      "description": "A variety of colorful and delicious food on display in a cafeteria.",
+      "imageUrl": "https://picsum.photos/seed/n4/600/400",
+      "imageHint": "campus dining"
+    }
+  ]
 }
